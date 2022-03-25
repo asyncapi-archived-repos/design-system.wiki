@@ -45,6 +45,9 @@ Although the current website looks great from the viewer's POV, we can definitel
 
 The approach to these components will definitely be more brand-focused than the product/tool level approach, as the website is intended to show what the initiative offers and how to get started.
 
+## 💡 Help us name the design system
+We are currently brainstorming a name for our new design system. [Leave your idea here ->](https://github.com/asyncapi/brand/discussions/26)
+
 ## ✍️ How to contribute
 The road on this journey is long, and we need your help to make the best out of it! At AsyncAPI, we value our community and always strive to make our work as transparent and collaborative as possible, which is why we encourage contributions of every kind: whether it's in the form of thoughts, ideas, code, documentation, etc. We are better together! 
 Have an idea? [Post an issue ->](https://github.com/asyncapi/design-system/issues/new/choose)
